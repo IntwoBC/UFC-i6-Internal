@@ -1,0 +1,16 @@
+{
+  "header": {
+    "orderNumber": "PO20514",
+    "vendorNumber": "01-A000001",
+    "poDate": "2026-03-03"
+  },
+  "lines": [
+    {
+      "lineNo": 10000,
+      "item": "J0000001",
+      "location": "AM62",
+      "quantityRecieved": 59621,
+      "unitOfMeasure": "LTR"
+    }
+  ]
+}

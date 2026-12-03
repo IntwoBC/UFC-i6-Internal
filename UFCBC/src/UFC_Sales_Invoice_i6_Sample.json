@@ -1,0 +1,25 @@
+{
+  "header": {
+    "orderNumber": "I6-SI-000005",
+    "customerNumber": "10000",
+    "orderDate": "2026-10-08",
+    "externalDocumentNo": "I6-SI-000005",
+    "vatPern": "VAT20",
+    "location": "DUB"
+  },
+  "lines": [
+    {
+      "lineItemNumber": 1,
+      "item": "ITEM-001",
+      "description": "Aviation fuel service",
+      "location": "DUB",
+      "quantityOrdered": 250,
+      "pricingUnitOfMeasure": "LTR",
+      "ticketNo": "TKT-0001",
+      "destination": "LHR",
+      "aircraftRegistration": "EI-ABC",
+      "flightCode": "UFC101",
+      "aircraftType": "A320"
+    }
+  ]
+}

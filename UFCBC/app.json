@@ -1,0 +1,39 @@
+{
+  "id": "863975be-74a1-4473-96f5-eac814bcaaf4",
+  "name": "UFCBC",
+  "publisher": "Intwo",
+  "version": "1.0.0.40",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "22934eb7-55b0-45fa-a8a2-fc691676382a",
+      "name": "UFC",
+      "publisher": "InTWO",
+      "version": "1.0.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
